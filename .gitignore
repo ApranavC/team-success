@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+*.tsbuildinfo
+.DS_Store
+*.local
+
+# Real usage data — never commit. Add new data files here.
+master-usage.json
+*-usage.json
+data/
+
+# Local tooling
+.claude/
